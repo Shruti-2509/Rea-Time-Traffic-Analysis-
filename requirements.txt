@@ -1,0 +1,10 @@
+streamlit>=1.25.0
+opencv-python>=4.8.0
+plotly>=5.20.0
+pandas>=2.1.0
+numpy>=1.26.0
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+sqlite-utils>=3.0.0
+git+https://github.com/isl-org/RT-DETR.git@main#egg=rt-detr

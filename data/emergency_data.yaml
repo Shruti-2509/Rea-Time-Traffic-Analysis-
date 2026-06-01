@@ -1,0 +1,4 @@
+train: data/emergency_dataset/train/images
+val: data/emergency_dataset/val/images
+nc: 3
+names: ['ambulance', 'fire_truck', 'police_vehicle']

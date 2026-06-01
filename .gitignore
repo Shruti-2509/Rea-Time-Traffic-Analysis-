@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.python-version
+.idea/
+.vscode/
+.DS_Store
+*.db
+data/videos/
+resources/models/
+.streamlit/
+models/*.pt

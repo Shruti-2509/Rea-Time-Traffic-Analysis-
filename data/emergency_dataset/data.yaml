@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Ambulance', 'ambulance', 'emergency-vehicles', 'firetruck', 'negative examples', 'police']
+
+roboflow:
+  workspace: shruti-biradar-s-workspace
+  project: emergency-vehicles-knfj3-h8om3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/shruti-biradar-s-workspace/emergency-vehicles-knfj3-h8om3/dataset/1
